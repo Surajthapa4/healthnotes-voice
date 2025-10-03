@@ -8,7 +8,7 @@ import {
 interface UseSpeechToTextReturn {
   isRecording: boolean;
   transcription: string;
-  startRecording: () => void;
+  startRecording: () => Promise<void>;
   stopRecording: () => void;
   clearTranscription: () => void;
   testTranscription: () => void;
